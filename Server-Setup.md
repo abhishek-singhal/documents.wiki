@@ -19,6 +19,12 @@ sudo apt-get install apache2
 ```
 This will install the Apache2 package in your Linux machine.
 
+## Tomcat8
+Tomcat8 is used to host Java Applications
+
+```
+sudo apt-get install tomcat8
+```
 ## Java
 To install Oracle Java, you need to create an account on their website before downloading it. Hence, we will focus on installing OpenJDK rather than Oracle's JDK.
 ```
@@ -33,6 +39,19 @@ sudo apt-get install maven
 mvn -version
 mvn clean package
 ```
+## Python3
+Python web application can also be hosted on Apache2 with some additional plugins.
+
+Install Python3 and Pip
+```
+sudo apt-get install python3
+sudo apt-get install python3-pip
+```
+Install `mod-wsgi` plugin for running python web applications on apache2 and enable it
+```
+sudo apt-get install libapache2-mod-wsgi-py3
+sudo a2enmod wsgi
+```
 
 ## SSL Certificates
 To get free SSL certificates for your websites, you can use [LetsEncrypt](https://letsencrypt.org/)
@@ -44,3 +63,5 @@ sudo apt-get install certbot python-certbot-apache
 sudo certbot --apache
 ```
 For more information, [Click Here](https://certbot.eff.org/lets-encrypt/ubuntubionic-apache)
+
+# Configurations
